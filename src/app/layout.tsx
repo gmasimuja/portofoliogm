@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Archivo } from "next/font/google";
+import { siteUrl } from "./data";
+import { jsonLdString } from "./jsonld";
 import "./globals.css";
 
 const archivo = Archivo({
@@ -9,68 +11,67 @@ const archivo = Archivo({
   display: "swap",
 });
 
-const siteUrl = "https://portofoliogm.vercel.app";
 const title = "Gantang Masimuja, M.T. | Konsultan Geofisika & Geoteknik";
-const description =
-  "Investigasi bawah permukaan untuk pembangkit listrik, gedung, bendungan, jalan tol, dan kawasan industri: MASW, seismic downhole & crosshole, geolistrik/ERT, GPR, dan uji in-situ. Laboratorium Fisika Bumi ITB.";
+const metaDescription =
+  "Konsultan geofisika & geoteknik, Lab Fisika Bumi ITB: survei MASW, downhole, crosshole, geolistrik/ERT, pemodelan 3D, GPR untuk kelas situs, lereng, rongga, air tanah.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title,
-  description,
+  title: { default: title, template: "%s | Gantang Masimuja" },
+  description: metaDescription,
+  applicationName: "Gantang Masimuja",
   keywords: [
     "konsultan geofisika",
-    "survei geolistrik",
-    "MASW",
+    "jasa survei geofisika",
+    "survei MASW",
     "seismic downhole",
     "seismic crosshole",
-    "GPR",
+    "kelas situs SNI 1726:2019",
+    "Vs30",
+    "survei geolistrik",
+    "ERT 2D",
+    "pemodelan 3D geolistrik",
     "deteksi rongga",
+    "sinkhole karst",
+    "stabilitas lereng",
     "eksplorasi air tanah",
-    "Vs30 kelas situs",
+    "GPR",
     "geoteknik",
-    "ITB",
+    "Laboratorium Fisika Bumi ITB",
+    "geophysical survey Indonesia",
   ],
-  authors: [{ name: "Gantang Masimuja" }],
+  authors: [{ name: "Gantang Masimuja", url: siteUrl }],
+  creator: "Gantang Masimuja",
+  category: "Geophysical and geotechnical engineering services",
   alternates: { canonical: "/" },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-snippet": -1,
+      "max-image-preview": "large",
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
     type: "profile",
     locale: "id_ID",
     url: siteUrl,
     siteName: "Gantang Masimuja",
     title,
-    description,
+    description: metaDescription,
+    firstName: "Gantang",
+    lastName: "Masimuja",
   },
-  twitter: { card: "summary", title, description },
+  twitter: { card: "summary_large_image", title, description: metaDescription },
+  formatDetection: { telephone: false },
+  other: { "geo.region": "ID" },
 };
 
 export const viewport: Viewport = {
   themeColor: "#f4f6f5",
-};
-
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  name: "Gantang Masimuja",
-  honorificSuffix: "M.T.",
-  jobTitle: "Konsultan Geofisika dan Geoteknik",
-  url: siteUrl,
-  email: "mailto:gmasimuja@gmail.com",
-  affiliation: {
-    "@type": "Organization",
-    name: "Laboratorium Fisika Bumi, Institut Teknologi Bandung",
-  },
-  alumniOf: { "@type": "CollegeOrUniversity", name: "Institut Teknologi Bandung" },
-  knowsAbout: [
-    "MASW",
-    "Seismic downhole",
-    "Seismic crosshole",
-    "Electrical resistivity tomography",
-    "Ground penetrating radar",
-    "Pressuremeter test",
-    "Groundwater exploration",
-  ],
-  sameAs: ["https://www.linkedin.com/in/gantangmasimuja/", "https://github.com/gmasimuja"],
 };
 
 export default function RootLayout({
@@ -83,7 +84,7 @@ export default function RootLayout({
       <body>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: jsonLdString }}
         />
         {children}
       </body>

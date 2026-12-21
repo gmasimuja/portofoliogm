@@ -1,7 +1,17 @@
 import { Download, Mail } from "lucide-react";
 import CrossSection from "./components/CrossSection";
 import ProjectRecord from "./components/ProjectRecord";
-import { contact, rfqMailto, services, steps, webProjects } from "./data";
+import {
+  contact,
+  faqs,
+  lastUpdated,
+  publication,
+  rfqMailto,
+  services,
+  software,
+  steps,
+  webProjects,
+} from "./data";
 
 const facts = [
   { value: "Sejak 2019", label: "survei lapangan bersama Laboratorium Fisika Bumi ITB" },
@@ -32,6 +42,7 @@ export default function Home() {
             <a href="#proyek" className="nav-link">Proyek</a>
             <a href="#cara-kerja" className="nav-link">Cara kerja</a>
             <a href="#profil" className="nav-link">Profil</a>
+            <a href="#tanya-jawab" className="nav-link">Tanya jawab</a>
           </nav>
           <a href={rfqMailto} className="btn btn-primary btn-sm whitespace-nowrap">
             Minta penawaran
@@ -50,8 +61,9 @@ export default function Home() {
           </h1>
           <p className="mt-6 max-w-[58ch] text-lg leading-relaxed text-ink-2">
             Investigasi bawah permukaan untuk pembangkit listrik, gedung, bendungan,
-            jalan tol, dan kawasan industri: parameter dinamik tanah, deteksi rongga,
-            dan eksplorasi air tanah, dengan laporan yang siap dipakai tim desain.
+            jalan tol, dan kawasan industri: parameter dinamik tanah, stabilitas
+            lereng, deteksi rongga, eksplorasi air tanah, dan pemodelan 3D geolistrik,
+            dengan laporan yang siap dipakai tim desain.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a href={rfqMailto} className="btn btn-primary">
@@ -189,7 +201,7 @@ export default function Home() {
                 <div>
                   <dt>Pendidikan</dt>
                   <dd>
-                    Magister Teknik Geoteknik, ITB (2025)
+                    Magister Teknik Sipil, ITB (2025)
                     <br />
                     Sarjana Fisika, ITB (2019)
                   </dd>
@@ -206,13 +218,53 @@ export default function Home() {
                   <dt>Bahasa</dt>
                   <dd>Indonesia, Inggris, Arab</dd>
                 </div>
+                <div>
+                  <dt>Perangkat lunak analisis</dt>
+                  <dd>{software.join(", ")}</dd>
+                </div>
+                <div className="sm:col-span-2">
+                  <dt>Publikasi</dt>
+                  <dd>
+                    {publication.authors} ({publication.year}).{" "}
+                    <cite className="not-italic font-semibold">{publication.title}</cite>.{" "}
+                    {publication.venue}.{" "}
+                    <a
+                      href={publication.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-link"
+                    >
+                      DOI {publication.doi}
+                    </a>
+                  </dd>
+                </div>
               </dl>
             </div>
           </div>
         </section>
 
+        {/* FAQ */}
+        <section id="tanya-jawab" className="wrap section">
+          <div className="section-head">
+            <h2 className="display text-3xl md:text-5xl">Tanya jawab</h2>
+            <p className="text-ink-2 max-w-[52ch] text-lg">
+              Pertanyaan yang sering diajukan tim proyek sebelum memesan survei.
+            </p>
+          </div>
+          <div className="mt-10 border-t border-rule">
+            {faqs.map((f) => (
+              <details key={f.q} className="faq">
+                <summary>
+                  <h3 className="faq-q">{f.q}</h3>
+                </summary>
+                <p className="faq-a">{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+
         {/* CONTACT */}
-        <section id="kontak" className="wrap section">
+        <section id="kontak" className="wrap pb-20 md:pb-28">
           <div className="contact">
             <div>
               <h2 className="display text-3xl md:text-5xl max-w-[16ch]">
@@ -303,7 +355,10 @@ export default function Home() {
 
       <footer className="border-t border-rule">
         <div className="wrap py-8 flex flex-col gap-3 sm:flex-row sm:justify-between text-sm text-ink-2">
-          <span>© {new Date().getFullYear()} Gantang Masimuja</span>
+          <span>
+            © {new Date().getFullYear()} Gantang Masimuja. Diperbarui{" "}
+            <time dateTime={lastUpdated.iso}>{lastUpdated.label}</time>.
+          </span>
           <span className="flex gap-5">
             <a href={contact.linkedin} target="_blank" rel="noopener noreferrer" className="nav-link">
               LinkedIn

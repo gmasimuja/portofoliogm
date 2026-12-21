@@ -1,3 +1,6 @@
+export const siteUrl = "https://portofoliogm.vercel.app";
+export const lastUpdated = { iso: "2026-12-21", label: "Desember 2026" };
+
 export const contact = {
   email: "gmasimuja@gmail.com",
   linkedin: "https://www.linkedin.com/in/gantangmasimuja/",
@@ -39,7 +42,7 @@ export const services: Service[] = [
   {
     question: "Berapa kelas situs dan parameter dinamik tanah di lokasi ini?",
     answer:
-      "Profil kecepatan gelombang geser (Vs) dan gelombang P untuk analisis kegempaan dan desain fondasi.",
+      "Profil kecepatan gelombang geser (Vs) dan gelombang P untuk analisis kegempaan, desain fondasi, dan analisis stabilitas lereng.",
     methods: [
       "MASW",
       "Seismic downhole",
@@ -47,8 +50,9 @@ export const services: Service[] = [
       "Seismik refraksi",
       "Mikroseismik",
     ],
-    deliverables: "Profil Vs terhadap kedalaman, Vs30 dan kelas situs, modulus dinamik",
-    usedFor: "Gedung tinggi, bendungan, PLTN, jalan tol",
+    deliverables:
+      "Profil Vs terhadap kedalaman, Vs30 dan kelas situs (SNI 1726:2019), modulus dinamik",
+    usedFor: "Gedung tinggi, bendungan, PLTN, jalan tol, lereng dan timbunan",
   },
   {
     question: "Apakah ada rongga, sinkhole, atau anomali di bawah tapak?",
@@ -57,6 +61,15 @@ export const services: Service[] = [
     methods: ["Geolistrik / ERT 2D", "GPR"],
     deliverables: "Penampang resistivitas & radargram terinterpretasi, peta zona anomali",
     usedFor: "Kawasan karst, fondasi pabrik dan gedung, jalan akses",
+  },
+  {
+    question: "Seberapa luas sebaran lapisan dan anomali itu dalam tiga dimensi?",
+    answer:
+      "Data geolistrik dari banyak lintasan atau titik ukur (X, Y, elevasi, resistivitas) digabung menjadi satu model 3D, sehingga batas lapisan, akuifer, atau zona rongga terlihat utuh, bukan per penampang.",
+    methods: ["Pemodelan 3D geolistrik (data XYZR)"],
+    deliverables:
+      "Model blok 3D resistivitas, irisan horizontal per kedalaman, isosurface zona anomali, estimasi volume",
+    usedFor: "Kawasan karst, eksplorasi air tanah, tapak industri dan tambang",
   },
   {
     question: "Di mana dan seberapa dalam sumber air tanahnya?",
@@ -179,6 +192,25 @@ export const sectors: Sector[] = [
     ],
   },
   {
+    sector: "Riset dan pemodelan data",
+    items: [
+      {
+        year: "2026",
+        name: "Riset stabilitas lereng: survei MASW dua lintasan",
+        place: "Cianjur, Jawa Barat",
+        methods: ["MASW"],
+        note: "Akuisisi dengan node seismik SmartSolo, pengolahan, dan laporan",
+      },
+      {
+        year: "2026",
+        name: "Pemodelan 3D resistivitas bawah permukaan",
+        place: "",
+        methods: ["Geolistrik", "Pemodelan 3D"],
+        note: "Model 3D dari data geolistrik XYZR",
+      },
+    ],
+  },
+  {
     sector: "Transportasi dan sumber daya air",
     items: [
       {
@@ -238,6 +270,7 @@ export const methodFilters = [
   "Crosshole",
   "Refraksi",
   "Geolistrik",
+  "Pemodelan 3D",
   "GPR",
   "Thermal resistivity",
   "PMT",
@@ -265,6 +298,44 @@ export const steps = [
   {
     title: "Laporan dan presentasi",
     body: "Laporan teknis dengan penampang, tabel parameter, dan rekomendasi desain, dipresentasikan kepada tim proyek.",
+  },
+];
+
+export const publication = {
+  authors: "G. Handayani & G. Masimuja",
+  year: "2024",
+  title: "MASW Measurements on Very Dense Fill of Freeport Mining",
+  venue: "Journal of Physics: Conference Series 2734, 012016",
+  doi: "10.1088/1742-6596/2734/1/012016",
+  url: "https://doi.org/10.1088/1742-6596/2734/1/012016",
+};
+
+export const software = ["Res2DInv", "DEEPSOIL", "OpenQuake"];
+
+export const faqs = [
+  {
+    q: "Apa itu survei MASW dan kapan dibutuhkan?",
+    a: "MASW (Multichannel Analysis of Surface Waves) mengukur gelombang permukaan dari atas tanah untuk menghasilkan profil kecepatan gelombang geser (Vs) terhadap kedalaman. Hasilnya dipakai untuk menentukan Vs30 dan kelas situs sesuai SNI 1726:2019, menghitung parameter dinamik tanah, serta menjadi input analisis respons gempa dan stabilitas lereng. Metode ini tidak memerlukan lubang bor.",
+  },
+  {
+    q: "Apa beda MASW, seismic downhole, dan seismic crosshole?",
+    a: "MASW diukur sepenuhnya dari permukaan sehingga cepat dan mencakup lintasan panjang. Seismic downhole memakai satu lubang bor dengan sensor yang diturunkan per kedalaman, sehingga resolusi vertikalnya lebih tinggi. Seismic crosshole memakai dua lubang bor atau lebih dan mengukur gelombang yang merambat horizontal di antaranya, sehingga memberi nilai Vs dan Vp paling rinci per lapisan. Pilihan metode bergantung pada kebutuhan desain, ketersediaan lubang bor, dan anggaran.",
+  },
+  {
+    q: "Bisakah geolistrik mendeteksi rongga atau sinkhole?",
+    a: "Bisa. Survei geolistrik 2D (ERT) memetakan resistivitas bawah permukaan; rongga berisi udara biasanya tampak sebagai anomali resistivitas tinggi, sedangkan rongga berisi air atau lempung tampak rendah. Untuk rongga dangkal, geolistrik sering dikombinasikan dengan GPR, dan anomali penting sebaiknya dikonfirmasi dengan pengeboran.",
+  },
+  {
+    q: "Apa itu pemodelan 3D geolistrik?",
+    a: "Pemodelan 3D geolistrik menggabungkan data resistivitas dari banyak lintasan atau titik ukur, dalam format koordinat X, Y, elevasi, dan resistivitas (XYZR), menjadi satu volume tiga dimensi. Dari model ini dapat dibuat irisan horizontal per kedalaman, isosurface zona anomali, dan estimasi volume, sehingga sebaran lateral akuifer atau rongga lebih mudah dipahami tim desain.",
+  },
+  {
+    q: "Data apa yang perlu disiapkan untuk meminta penawaran survei?",
+    a: "Lokasi proyek, tujuan survei (misalnya kelas situs, deteksi rongga, atau air tanah), perkiraan luas area atau panjang lintasan, target kedalaman, jadwal, serta data pendukung yang sudah ada seperti peta, layout, dan data bor. Dengan data itu proposal teknis dan biaya bisa disusun lebih tepat.",
+  },
+  {
+    q: "Di wilayah mana layanan survei tersedia?",
+    a: "Seluruh Indonesia dan luar negeri. Proyek yang pernah dikerjakan tersebar dari Aceh sampai Papua, termasuk Ibu Kota Nusantara, serta Baucau di Timor-Leste. Basis kerja di Jawa Tengah.",
   },
 ];
 

@@ -1,0 +1,47 @@
+# Gantang Masimuja, M.T. — Konsultan Geofisika dan Geoteknik
+
+> Gantang Masimuja is an Indonesian geophysics and geotechnical consultant at the Earth Physics Laboratory (Laboratorium Fisika Bumi), Institut Teknologi Bandung (ITB). He has carried out subsurface investigations since 2019 for power plants, government buildings, dams, toll roads, mines and industrial estates across Indonesia and in Timor-Leste. Website language: Indonesian. Contact: gmasimuja@gmail.com.
+
+## Services / Layanan
+
+- Site class and dynamic soil parameters (kelas situs, Vs30 per SNI 1726:2019): MASW, seismic downhole, seismic crosshole, seismic refraction, microseismic. Used for high-rise buildings, dams, nuclear power plant sites, toll roads, slopes and embankments.
+- Slope stability support data (stabilitas lereng): shear-wave velocity profiles from MASW as input for slope stability analysis.
+- Cavity and sinkhole detection (deteksi rongga, karst): 2D electrical resistivity tomography (ERT/geolistrik) and ground penetrating radar (GPR).
+- 3D resistivity modelling (pemodelan 3D geolistrik): combining resistivity data in XYZR format (X, Y, elevation, resistivity) into a 3D block model with depth slices, anomaly isosurfaces and volume estimates.
+- Groundwater exploration (eksplorasi air tanah): 1D and 2D resistivity, ADMT.
+- Electrical and thermal soil resistivity for grounding and cable design.
+- Borehole in-situ testing: pressuremeter test (PMT) and gamma-ray logging.
+
+## Selected projects / Rekam jejak
+
+- 2026 — Slope stability research, Cianjur, West Java: two-line MASW survey with SmartSolo seismic nodes; data acquisition, processing and report.
+- 2026 — 3D resistivity modelling from XYZR geoelectrical data.
+- 2026 — Aquifer exploration for Geo Dipa Energi geothermal project, Gunung Patuha, West Java (2D ERT, field coordinator).
+- 2026 — Cavity and sinkhole detection in karst, Baucau, Timor-Leste (2D ERT, Wenner–Schlumberger).
+- 2026 — DPR, DPD II and IKN Authority buildings, Ibu Kota Nusantara (MASW).
+- 2026 — Groundwater exploration, Cipada, Bandung (resistivity, ADMT).
+- 2025 — Bank Indonesia building (resistivity, GPR); Riau & Jambi vertical hospitals (MASW); Pulau Bulan solar plant (resistivity, thermal resistivity); PLN submarine cable, Southeast Sulawesi (2D resistivity).
+- 2024–2025 — Star Energy geothermal, Darajat and Gunung Salak (seismic downhole).
+- 2024 — Nuclear power plant project, West Kalimantan (seismic crosshole); PT Ceria embankment, Kolaka (seismic downhole).
+- 2022 — PT Freeport Indonesia area, Tembagapura, Papua (MASW); Batang Industrial Estate (resistivity).
+- 2021–2022 — Semarang–Yogyakarta and Solo–Yogyakarta toll roads (seismic downhole, MASW).
+- 2019–2022 — Dams in Seram, Kebumen, Trenggalek and Tripa 3 (PMT, downhole, refraction, MASW).
+- 2019 — PT Antam smelter, East Halmahera (resistivity, seismic downhole).
+
+## Credentials / Profil
+
+- Magister Teknik Sipil (Master of Civil Engineering), ITB, 2025.
+- Sarjana Fisika (Bachelor of Physics), ITB, 2019.
+- Earth Physics Laboratory ITB since 2019 (operator 2019–2020, field coordinator 2021–2025).
+- Software: Res2DInv, DEEPSOIL, OpenQuake.
+- Languages: Indonesian, English, Arabic.
+- Publication: G. Handayani & G. Masimuja (2024), "MASW Measurements on Very Dense Fill of Freeport Mining", Journal of Physics: Conference Series 2734, 012016. https://doi.org/10.1088/1742-6596/2734/1/012016
+
+## Links
+
+- Website: https://portofoliogm.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/gantangmasimuja/
+- CV (PDF): https://portofoliogm.vercel.app/CV_Gantang_Masimuja.pdf
+- Request a quote / Minta penawaran: email gmasimuja@gmail.com with project location, survey purpose, area or line length, target depth, schedule and any existing maps or borehole data.
+
+Last updated: 2026-12-21
