@@ -7,7 +7,7 @@
 - Site class and dynamic soil parameters (kelas situs, Vs30 per SNI 1726:2019): MASW, seismic downhole, seismic crosshole, seismic refraction, microseismic. Used for high-rise buildings, dams, nuclear power plant sites, toll roads, slopes and embankments.
 - Slope stability support data (stabilitas lereng): shear-wave velocity profiles from MASW as input for slope stability analysis.
 - Cavity and sinkhole detection (deteksi rongga, karst): 2D electrical resistivity tomography (ERT/geolistrik) and ground penetrating radar (GPR).
-- 3D resistivity modelling (pemodelan 3D geolistrik): combining resistivity data in XYZR format (X, Y, elevation, resistivity) into a 3D block model with depth slices, anomaly isosurfaces and volume estimates.
+- 3D resistivity modelling (pemodelan 3D geolistrik): combining results from many resistivity lines into one 3D model in real coordinates, delivered as a 3D block, a fence diagram of all lines and horizontal slices per elevation.
 - Groundwater exploration (eksplorasi air tanah): 1D and 2D resistivity, ADMT.
 - Electrical and thermal soil resistivity for grounding and cable design.
 - Borehole in-situ testing: pressuremeter test (PMT) and gamma-ray logging.
@@ -15,7 +15,7 @@
 ## Selected projects / Rekam jejak
 
 - 2026 — Slope stability research, Cianjur, West Java: two-line MASW survey with SmartSolo seismic nodes; data acquisition, processing and report.
-- 2026 — 3D resistivity modelling from XYZR geoelectrical data.
+- 2026 — 3D geoelectrical (resistivity) modelling, Polewali, Southeast Sulawesi: 3D model built from 8 intersecting ERT lines. Example images: https://portofoliogm.vercel.app/images/pemodelan-3d-geolistrik-polewali-blok-3d.webp
 - 2026 — Aquifer exploration for Geo Dipa Energi geothermal project, Gunung Patuha, West Java (2D ERT, field coordinator).
 - 2026 — Cavity and sinkhole detection in karst, Baucau, Timor-Leste (2D ERT, Wenner–Schlumberger).
 - 2026 — DPR, DPD II and IKN Authority buildings, Ibu Kota Nusantara (MASW).

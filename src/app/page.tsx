@@ -1,5 +1,5 @@
 import { Download, Mail } from "lucide-react";
-import CrossSection from "./components/CrossSection";
+import ModelShowcase from "./components/ModelShowcase";
 import ProjectRecord from "./components/ProjectRecord";
 import {
   contact,
@@ -77,7 +77,7 @@ export default function Home() {
           </div>
 
           <div className="mt-14 md:mt-16">
-            <CrossSection />
+            <ModelShowcase />
           </div>
         </section>
 

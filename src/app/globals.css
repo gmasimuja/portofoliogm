@@ -169,30 +169,45 @@ body {
   outline-offset: 3px;
 }
 
-/* Hero figure */
-.xsec-reveal {
-  animation: xsec-reveal 1.8s cubic-bezier(0.22, 0.7, 0.2, 1) both 0.2s;
+/* Hero figure: 3D model showcase */
+.showcase {
+  display: grid;
+  gap: 0.75rem;
 }
-.xsec-electrodes {
-  animation: xsec-fade 0.6s ease-out both;
-}
-@keyframes xsec-reveal {
-  from {
-    clip-path: inset(0 100% 0 0);
+@media (min-width: 768px) {
+  .showcase {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
   }
-  to {
-    clip-path: inset(0 0 0 0);
-  }
-}
-@keyframes xsec-fade {
-  from {
-    opacity: 0;
+  .plate-main {
+    grid-column: 1 / -1;
   }
 }
-@media (max-width: 639px) {
-  .xsec-axis {
-    display: none;
-  }
+.plate {
+  display: block;
+  background: #fff;
+  border: 1px solid var(--color-rule);
+  border-radius: 8px;
+  padding: 0.75rem;
+  transition: border-color 0.15s;
+}
+.plate:hover {
+  border-color: var(--color-ink);
+}
+.plate-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.plate-label {
+  display: inline-block;
+  margin-top: 0.6rem;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.25rem 0.55rem;
+  border-radius: 4px;
 }
 
 /* Facts */
@@ -449,8 +464,7 @@ body {
   html {
     scroll-behavior: auto;
   }
-  .xsec-reveal,
-  .xsec-electrodes {
-    animation: none;
+  .plate {
+    transition: none;
   }
 }

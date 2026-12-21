@@ -65,10 +65,10 @@ export const services: Service[] = [
   {
     question: "Seberapa luas sebaran lapisan dan anomali itu dalam tiga dimensi?",
     answer:
-      "Data geolistrik dari banyak lintasan atau titik ukur (X, Y, elevasi, resistivitas) digabung menjadi satu model 3D, sehingga batas lapisan, akuifer, atau zona rongga terlihat utuh, bukan per penampang.",
-    methods: ["Pemodelan 3D geolistrik (data XYZR)"],
+      "Hasil geolistrik dari banyak lintasan digabung menjadi satu model 3D, sehingga batas lapisan, akuifer, atau zona rongga terlihat utuh, bukan per penampang.",
+    methods: ["Pemodelan 3D geolistrik"],
     deliverables:
-      "Model blok 3D resistivitas, irisan horizontal per kedalaman, isosurface zona anomali, estimasi volume",
+      "Model blok 3D resistivitas, fence diagram antarlintasan, irisan horizontal per elevasi, isosurface zona anomali",
     usedFor: "Kawasan karst, eksplorasi air tanah, tapak industri dan tambang",
   },
   {
@@ -203,10 +203,10 @@ export const sectors: Sector[] = [
       },
       {
         year: "2026",
-        name: "Pemodelan 3D resistivitas bawah permukaan",
-        place: "",
+        name: "Hasil pemodelan 3D geolistrik",
+        place: "Polewali, Sulawesi Tenggara",
         methods: ["Geolistrik", "Pemodelan 3D"],
-        note: "Model 3D dari data geolistrik XYZR",
+        note: "Model 3D dari 8 lintasan ERT",
       },
     ],
   },
@@ -301,6 +301,34 @@ export const steps = [
   },
 ];
 
+export const modelShowcase = {
+  caption:
+    "Contoh hasil pemodelan 3D geolistrik dari 8 lintasan ERT di Polewali, Sulawesi Tenggara: blok 3D dengan potongan sudut, fence diagram antarlintasan, dan irisan horizontal per elevasi. Skala resistivitas 1–500 Ohm.m, eksagerasi vertikal 1,5×. Klik gambar untuk ukuran penuh.",
+  images: [
+    {
+      src: "/images/pemodelan-3d-geolistrik-polewali-blok-3d.webp",
+      width: 1940,
+      height: 1100,
+      label: "Blok 3D resistivitas",
+      alt: "Blok 3D model resistivitas hasil pemodelan geolistrik 8 lintasan ERT (L1–L8) di Polewali, Sulawesi Tenggara, dengan potongan sudut yang memperlihatkan zona resistivitas tinggi dan rendah hingga elevasi −44 m",
+    },
+    {
+      src: "/images/pemodelan-3d-geolistrik-polewali-fence-diagram.webp",
+      width: 1940,
+      height: 1100,
+      label: "Fence diagram 8 lintasan",
+      alt: "Fence diagram penampang resistivitas 2D dari 8 lintasan ERT yang saling berpotongan, disusun dalam ruang 3D, Polewali, Sulawesi Tenggara",
+    },
+    {
+      src: "/images/pemodelan-3d-geolistrik-polewali-irisan-elevasi.webp",
+      width: 2000,
+      height: 1040,
+      label: "Irisan per elevasi",
+      alt: "Delapan irisan horizontal model resistivitas 3D pada elevasi +5 m hingga −36 m dalam koordinat UTM, memperlihatkan sebaran lateral zona resistivitas, Polewali, Sulawesi Tenggara",
+    },
+  ],
+};
+
 export const publication = {
   authors: "G. Handayani & G. Masimuja",
   year: "2024",
@@ -327,7 +355,7 @@ export const faqs = [
   },
   {
     q: "Apa itu pemodelan 3D geolistrik?",
-    a: "Pemodelan 3D geolistrik menggabungkan data resistivitas dari banyak lintasan atau titik ukur, dalam format koordinat X, Y, elevasi, dan resistivitas (XYZR), menjadi satu volume tiga dimensi. Dari model ini dapat dibuat irisan horizontal per kedalaman, isosurface zona anomali, dan estimasi volume, sehingga sebaran lateral akuifer atau rongga lebih mudah dipahami tim desain.",
+    a: "Pemodelan 3D geolistrik menggabungkan hasil resistivitas dari banyak lintasan geolistrik menjadi satu volume tiga dimensi dalam koordinat sebenarnya. Dari model ini dibuat blok 3D, fence diagram antarlintasan, dan irisan horizontal per elevasi, sehingga sebaran lateral akuifer, zona lemah, atau rongga lebih mudah dipahami tim desain dibanding membaca penampang 2D satu per satu.",
   },
   {
     q: "Data apa yang perlu disiapkan untuk meminta penawaran survei?",
